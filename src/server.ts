@@ -28,7 +28,7 @@ app.use(
 );
 
 app.get("/health", (req, res) => {
-  res.send({ message: "Hey" });
+  res.send({ message: "Hloooo" });
 });
 
 app.use("/api/auth", authRoutes);
